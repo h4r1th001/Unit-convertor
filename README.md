@@ -1,4 +1,16 @@
-# Unit-convertor
-This is a unit convertor project made in python by me.
-Feel free to use it 
+UNIT CONVERTER
 
+Status: ✅ Complete
+
+Features:
+- Time conversion
+- Speed conversion
+- Weight conversion
+- Length conversion
+- Temperature conversion
+
+Skills Learned:
+- Functions
+- if/elif statements
+- User input
+- Mathematical formulas
