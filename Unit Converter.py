@@ -1,4 +1,4 @@
-# length, time, speed, weight, area, volume, temperature
+# length, time, speed, weight, temperature
 import time
 def delayed_print(text):
     print(text)
